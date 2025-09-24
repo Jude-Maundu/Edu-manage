@@ -1,25 +1,27 @@
-import logo from './logo.svg';
 import './App.css';
+import 'bootstrap/dist/css/bootstrap.min.css';//styles
+import 'bootstrap/dist/js/bootstrap.bundle.min.js';// interactivity
+import  '@fortawesome/fontawesome-free/css/all.min.css'// icons
+import LandingPage from './components/pages/LandingPage';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Login from './components/pages/Login';
+import UserDashboard from './components/pages/UsersDashboard';
+import axios from 'axios';
+ 
+
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+   <BrowserRouter>
+     <Routes>
+        <Route path="/" element={<LandingPage />} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/userdashboard" element={<UserDashboard />} />
+     </Routes>
+    </BrowserRouter>
   );
 }
 
 export default App;
+

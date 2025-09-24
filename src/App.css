@@ -1,38 +1,15 @@
-.App {
+/* site colors */
+:root {
+  --primary-color:#2c3e50;
+  --secondary-color:#2980b9;
+  --primary2-color:darkblue;
+  --light-color:#ecf0f1;
+}
+
+/* hero section => Gradient  Primary-secondary , alignment-center text white alignment-center padding*/
+.hero-section{
+  background: linear-gradient(135deg,var(--primary2-color)0%, var(--light-color)100% );
+  color:white;
+  padding: 100px 0px;
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
 }
